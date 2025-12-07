@@ -1,0 +1,13 @@
+# Dependências
+node_modules/
+
+# Sessão do WhatsApp (NUNCA suba isso!)
+auth_info/
+
+# Arquivos temporários
+*.log
+.DS_Store
+Thumbs.db
+
+# Variáveis de ambiente
+.env
